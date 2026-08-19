@@ -30,10 +30,11 @@ knowledge/
     README.md
     TEMPLATE.md
   projects/
-    athena/
-    oxson/
-    hamburgueria/
-    perfumaria/
+    README.md
+    <projeto>/
+      lessons/
+      architecture/
+      decisions/
 
 financas/
   README.md
@@ -68,7 +69,7 @@ Definem **como trabalhar**. Devem permanecer relativamente estáveis e versionad
 Registram **o que aprendemos com problemas reais**, incluindo sintoma, causa, diagnóstico, solução, validação e prevenção.
 
 ### Project Knowledge
-Registra conhecimento que depende de um projeto específico, como arquitetura, decisões e regras de negócio.
+Registra conhecimento que depende de um projeto específico, como arquitetura, decisões e regras de negócio. A estrutura de cada projeto só deve ser criada quando houver conteúdo real.
 
 Uma falha isolada não deve modificar automaticamente uma skill. O fluxo recomendado é:
 
