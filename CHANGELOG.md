@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.4 — agentes universais e contador empresarial
+
+- Criada a skill **Contador Empresarial** para tributação, fiscal, MEI/Simples, contabilidade gerencial, planejamento tributário lícito, auditoria e integração com os projetos de hamburgueria e perfumaria.
+- Criada a skill **Code Reviewer Universal** para revisar código de qualquer projeto, com foco em bugs, regressões, segurança, dados, arquitetura e testes ausentes.
+- Criada a skill **QA Universal** para testes funcionais, regressão, casos-limite, permissões, dados e registro reproduzível de bugs.
+- Criada a skill **Professor de Programação** para ensinar programação a partir dos projetos reais do usuário, com explicações em camadas, debugging didático e exercícios práticos.
+- Atualizado o README para registrar os agentes/skills ativos e incluir o projeto de perfumaria.
+
 ## v0.3 — base integrada
 
 - Consolidada a metodologia original do Consultor de Investimentos.
@@ -20,3 +28,6 @@
 - LCI/LCA avançado.
 - ETFs e exposição internacional.
 - Tributação por classe de ativo.
+- Especializações do Contador Empresarial para emissão fiscal por município/UF conforme os negócios evoluírem.
+- Checklists específicos de Code Review e QA por stack/projeto.
+- Trilha prática do Professor de Programação por projeto.
