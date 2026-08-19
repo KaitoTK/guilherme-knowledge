@@ -14,7 +14,13 @@ Não criar cópias divergentes por ferramenta.
 
 ## Instalação pessoal recomendada
 
-Disponibilizar as skills ao Codex no diretório pessoal de Agent Skills e apontar esse diretório para o clone local deste repositório, preferencialmente com links simbólicos.
+O Codex carrega skills pessoais em:
+
+```text
+$HOME/.agents/skills
+```
+
+Ele também suporta pastas de skill por link simbólico. Portanto, o clone local deste repositório pode continuar como fonte versionada e `$HOME/.agents/skills` apenas apontar para ele.
 
 Exemplo conceitual:
 
@@ -25,17 +31,15 @@ Exemplo conceitual:
 ~/.agents/skills/contador-empresarial -> ~/guilherme-knowledge/skills/contador-empresarial
 ```
 
-Assim, a atualização é:
+Assim, a atualização da fonte é apenas:
 
 ```text
 git pull
 ```
 
-sem copiar manualmente os arquivos.
+## Uso das skills
 
-## Uso
-
-As descrições no frontmatter devem permitir ativação automática quando a tarefa for compatível. Quando necessário, chamar explicitamente a skill pelo nome suportado pela interface Codex em uso.
+As descrições no frontmatter permitem que o Codex descubra e use skills aplicáveis. As skills também podem ser chamadas explicitamente quando a interface em uso oferecer esse fluxo.
 
 ## Regras por projeto
 
@@ -51,6 +55,45 @@ Exemplos de contexto específico:
 - fluxo de deploy;
 - limites de autonomia.
 
-## Observação sobre agentes/subagentes
+## Subagentes
 
-Não manter neste repositório uma configuração proprietária de subagentes sem documentação oficial confirmada para a versão do Codex utilizada. Code Reviewer e QA já funcionam como skills reutilizáveis; uma camada de orquestração multiagente pode ser adicionada depois, sem alterar a fonte oficial das skills.
+Codex suporta agentes personalizados em:
+
+```text
+~/.codex/agents/
+```
+
+para agentes pessoais, ou:
+
+```text
+.codex/agents/
+```
+
+para agentes específicos de um projeto.
+
+Este repositório contém templates universais em:
+
+```text
+adapters/codex/agents/code-reviewer.toml
+adapters/codex/agents/qa.toml
+```
+
+O Code Reviewer usa sandbox somente leitura. O QA usa workspace-write para permitir execução de testes que gerem caches/logs/artefatos, mas recebe instrução explícita para não editar código de aplicação.
+
+A configuração não fixa um modelo específico, para não acoplar os agentes a um modelo/preço que pode mudar. O Codex pode usar a configuração padrão vigente.
+
+## Fluxo recomendado
+
+```text
+Codex principal implementa
+        ↓
+code_reviewer revisa independentemente
+        ↓
+qa valida comportamento e regressão
+        ↓
+Codex principal corrige se necessário
+        ↓
+QA revalida
+```
+
+As skills continuam sendo a metodologia reutilizável; os subagentes são a camada de execução independente/paralela.
