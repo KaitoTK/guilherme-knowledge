@@ -5,9 +5,9 @@
 - Adicionado frontmatter compatível com o padrão Agent Skills às skills **Contador Empresarial**, **Code Reviewer Universal**, **QA Universal** e **Professor de Programação**.
 - Adicionados metadados Hermes para facilitar descoberta e categorização na Athena.
 - Criada documentação de integração com **Codex**, mantendo `skills/*/SKILL.md` como fonte oficial e usando `AGENTS.md` apenas para regras específicas de cada projeto.
+- Criados templates de subagentes Codex para **Code Reviewer** e **QA**, seguindo o esquema oficial de agentes personalizados em TOML.
 - Criada documentação de integração com **Athena/Hermes Agent** usando `skills.external_dirs`, permitindo consumir diretamente a mesma árvore de skills do repositório.
 - Definida preferência por montar o repositório compartilhado como somente leitura na Athena para evitar alterações acidentais da fonte versionada.
-- Configuração proprietária de subagentes Codex foi adiada até existir documentação oficial confirmada para a versão utilizada; Code Reviewer e QA permanecem utilizáveis como skills.
 
 ## v0.4 — agentes universais e contador empresarial
 
