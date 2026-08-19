@@ -2,7 +2,7 @@
 
 Esta pasta é a memória técnica acumulada do repositório `guilherme-knowledge`.
 
-Ela guarda problemas reais, causas confirmadas, soluções validadas, formas de diagnóstico e medidas de prevenção que possam reduzir a chance de repetirmos os mesmos erros.
+Ela guarda problemas reais, causas confirmadas ou prováveis claramente rotuladas, soluções validadas ou recomendações técnicas explícitas, formas de diagnóstico e medidas de prevenção que possam reduzir a chance de repetirmos os mesmos erros.
 
 ## O que entra aqui
 
@@ -12,11 +12,12 @@ Ela guarda problemas reais, causas confirmadas, soluções validadas, formas de 
 - problemas de infraestrutura;
 - problemas recorrentes de stack, framework ou ferramenta;
 - técnicas de diagnóstico que provaram ser úteis;
-- soluções validadas que são reutilizáveis entre projetos.
+- soluções validadas que são reutilizáveis entre projetos;
+- recomendações técnicas ainda não testadas, desde que estejam explicitamente classificadas como `solution_status: recommended`.
 
 ## O que não entra aqui
 
-- hipóteses não verificadas;
+- hipóteses não verificadas apresentadas como fatos;
 - palpites;
 - tentativas que não resolveram o problema;
 - notas temporárias de troubleshooting;
@@ -46,16 +47,34 @@ knowledge/lessons-learned/
 
 Crie categorias somente quando houver conteúdo real para registrar.
 
-## Regra de confiança
+## Modelo de metadados
 
-Cada lição deve declarar um estado:
+Cada lição deve separar quatro dimensões:
 
-- `confirmed`
-- `probable`
-- `historical`
-- `deprecated`
+### Verification
 
-Reviewer e QA devem dar preferência às lições `confirmed`.
+- `confirmed` — a afirmação central/causa possui evidência suficiente;
+- `probable` — forte evidência, mas confirmação incompleta.
+
+### Confidence
+
+- `high`
+- `medium`
+- `low`
+
+### Lifecycle
+
+- `active` — válida para uso atual;
+- `historical` — válida principalmente para contexto passado, versão ou ambiente específico;
+- `deprecated` — não deve orientar novas decisões sem revisão.
+
+### Solution status
+
+- `validated` — correção aplicada e resultado verificado;
+- `recommended` — recomendação técnica ainda sem validação registrada naquele incidente;
+- `not_applicable` — não há correção aplicável.
+
+Reviewer e QA devem priorizar lições com `verification: confirmed`, confiança adequada e `lifecycle: active`. Uma solução marcada como `recommended` nunca deve ser apresentada como solução comprovada.
 
 ## Fonte e atualização
 
