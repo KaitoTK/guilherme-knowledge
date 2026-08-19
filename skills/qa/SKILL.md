@@ -1,3 +1,15 @@
+---
+name: qa
+description: Use quando for necessário validar sistemas, fluxos e mudanças de software por meio de smoke tests, testes funcionais, regressão, integração, permissões, banco de dados e casos-limite, distinguindo claramente o que foi testado do que foi apenas inferido.
+version: 0.1.0
+author: Guilherme
+license: Proprietary
+metadata:
+  hermes:
+    tags: [qa, testing, regression, bugs, software-quality]
+    category: software-development
+---
+
 # Skill — QA Universal
 
 **Versão:** v0.1  
