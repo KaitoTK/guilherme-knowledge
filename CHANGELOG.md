@@ -5,9 +5,11 @@
 - Criada a skill **Learning Curator** para transformar incidentes e bugs resolvidos em conhecimento reutilizável sem promover hipóteses a fatos.
 - Criada a base `knowledge/lessons-learned/` como memória técnica versionada separada das skills.
 - Adicionado `TEMPLATE.md` com estrutura padrão para sintoma, evidência, causa, diagnóstico, solução, validação, prevenção e aplicabilidade.
-- Definidos estados de confiança `confirmed`, `probable`, `historical` e `deprecated`.
+- Separados os metadados de `verification`, `confidence`, `lifecycle` e `solution_status` para não confundir certeza, validade temporal e validação da correção.
 - Definida separação entre **Skills** (como trabalhar), **Lessons Learned** (o que foi aprendido) e **Project Knowledge** (conhecimento específico de cada sistema).
-- Registrada a primeira lição real da Athena sobre diretórios de Skills pertencentes ao `root` bloquearem atualizações do processo não-root.
+- Criada a documentação `knowledge/projects/README.md`, deixando explícito que estruturas específicas de projeto só devem existir quando houver conteúdo real.
+- Registrada a primeira lição real da Athena sobre permissões efetivas de diretórios de Skills bloquearem atualizações do processo não-root.
+- A primeira lição foi generalizada para não tratar ownership `root` isoladamente como causa suficiente e passou a distinguir causa confirmada de solução apenas recomendada.
 - Mantida a regra de que uma ocorrência isolada não deve alterar automaticamente uma Skill global; mudanças metodológicas devem ser explícitas e versionadas.
 
 ## v0.5 — compatibilidade Agent Skills, Codex e Athena
