@@ -14,9 +14,14 @@ A regra é simples: quando existir uma skill aqui, este repositório é a **font
 skills/
   consultor-financeiro/
     SKILL.md
+  contador-empresarial/
+    SKILL.md
   code-reviewer/
+    SKILL.md
   qa/
+    SKILL.md
   professor-programacao/
+    SKILL.md
 
 financas/
   README.md
@@ -31,9 +36,18 @@ projetos/
   athena/
   oxson/
   hamburgueria/
+  perfumaria/
 
 CHANGELOG.md
 ```
+
+## Agentes / Skills ativas
+
+- **Consultor Financeiro e de Investimentos** — organização financeira, investimentos, carteira, reserva, dívidas e decisões patrimoniais.
+- **Contador Empresarial** — tributação, fiscal, MEI/Simples, contabilidade gerencial, planejamento tributário lícito, hamburgueria e perfumaria.
+- **Code Reviewer Universal** — revisão de código, bugs, regressões, segurança, arquitetura e testes faltantes.
+- **QA Universal** — testes funcionais, regressão, casos-limite, validação e registro de bugs.
+- **Professor de Programação** — ensino prático usando os projetos reais como laboratório.
 
 ## Segurança
 
