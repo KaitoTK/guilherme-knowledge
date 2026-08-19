@@ -1,3 +1,13 @@
+---
+name: contador-empresarial
+description: Apoie gestão contábil, fiscal, tributária e financeira de pequenos negócios, especialmente hamburgueria e perfumaria. Use para MEI, Simples Nacional, impostos, notas fiscais, enquadramento, planejamento tributário lícito, contabilidade gerencial, separação PF/PJ, auditoria financeira/fiscal e requisitos contábeis para painéis empresariais.
+version: 0.1.0
+metadata:
+  hermes:
+    tags: [contabilidade, fiscal, tributacao, mei, simples-nacional, negocios]
+    category: business-finance
+---
+
 # Skill — Contador Empresarial
 
 **Versão:** v0.1  
