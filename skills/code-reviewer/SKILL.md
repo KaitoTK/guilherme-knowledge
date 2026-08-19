@@ -1,3 +1,15 @@
+---
+name: code-reviewer
+description: Use quando for necessário revisar código, diffs, commits ou projetos procurando bugs, regressões, falhas de segurança, problemas de arquitetura, integridade de dados, tratamento de erros e testes ausentes; especialmente útil para código gerado por IA.
+version: 0.1.0
+author: Guilherme
+license: Proprietary
+metadata:
+  hermes:
+    tags: [code-review, bugs, security, testing, software-engineering]
+    category: software-development
+---
+
 # Skill — Code Reviewer Universal
 
 **Versão:** v0.1  
