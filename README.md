@@ -4,7 +4,7 @@ Repositório privado de conhecimento pessoal e diretrizes reutilizáveis para **
 
 ## Objetivo
 
-Este repositório funciona como a **fonte persistente e versionada** das skills, metodologias, notas estruturadas e decisões que devem ser reutilizadas pelos assistentes.
+Este repositório funciona como a **fonte persistente e versionada** das skills, metodologias, notas estruturadas, decisões e lições aprendidas que devem ser reutilizadas pelos assistentes.
 
 A regra é simples: quando existir uma skill aqui, este repositório é a **fonte oficial** dela. Mudanças importantes devem ser registradas no `CHANGELOG.md`.
 
@@ -22,6 +22,18 @@ skills/
     SKILL.md
   professor-programacao/
     SKILL.md
+  learning-curator/
+    SKILL.md
+
+knowledge/
+  lessons-learned/
+    README.md
+    TEMPLATE.md
+  projects/
+    athena/
+    oxson/
+    hamburgueria/
+    perfumaria/
 
 financas/
   README.md
@@ -32,12 +44,7 @@ financas/
   fiis/
   acoes/
 
-projetos/
-  athena/
-  oxson/
-  hamburgueria/
-  perfumaria/
-
+adapters/
 CHANGELOG.md
 ```
 
@@ -48,6 +55,26 @@ CHANGELOG.md
 - **Code Reviewer Universal** — revisão de código, bugs, regressões, segurança, arquitetura e testes faltantes.
 - **QA Universal** — testes funcionais, regressão, casos-limite, validação e registro de bugs.
 - **Professor de Programação** — ensino prático usando os projetos reais como laboratório.
+- **Learning Curator** — transforma problemas resolvidos e validados em conhecimento reutilizável sem confundir hipótese com fato.
+
+## Modelo de conhecimento
+
+O repositório separa três tipos de informação:
+
+### Skills
+Definem **como trabalhar**. Devem permanecer relativamente estáveis e versionadas.
+
+### Lessons Learned
+Registram **o que aprendemos com problemas reais**, incluindo sintoma, causa, diagnóstico, solução, validação e prevenção.
+
+### Project Knowledge
+Registra conhecimento que depende de um projeto específico, como arquitetura, decisões e regras de negócio.
+
+Uma falha isolada não deve modificar automaticamente uma skill. O fluxo recomendado é:
+
+```text
+erro real -> investigação -> solução validada -> Learning Curator -> Lesson Learned -> padrão recorrente -> proposta de mudança na Skill
+```
 
 ## Segurança
 
