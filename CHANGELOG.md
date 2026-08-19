@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.6 — learning system and lessons learned
+
+- Criada a skill **Learning Curator** para transformar incidentes e bugs resolvidos em conhecimento reutilizável sem promover hipóteses a fatos.
+- Criada a base `knowledge/lessons-learned/` como memória técnica versionada separada das skills.
+- Adicionado `TEMPLATE.md` com estrutura padrão para sintoma, evidência, causa, diagnóstico, solução, validação, prevenção e aplicabilidade.
+- Definidos estados de confiança `confirmed`, `probable`, `historical` e `deprecated`.
+- Definida separação entre **Skills** (como trabalhar), **Lessons Learned** (o que foi aprendido) e **Project Knowledge** (conhecimento específico de cada sistema).
+- Registrada a primeira lição real da Athena sobre diretórios de Skills pertencentes ao `root` bloquearem atualizações do processo não-root.
+- Mantida a regra de que uma ocorrência isolada não deve alterar automaticamente uma Skill global; mudanças metodológicas devem ser explícitas e versionadas.
+
 ## v0.5 — compatibilidade Agent Skills, Codex e Athena
 
 - Adicionado frontmatter compatível com o padrão Agent Skills às skills **Contador Empresarial**, **Code Reviewer Universal**, **QA Universal** e **Professor de Programação**.
@@ -40,3 +50,4 @@
 - Especializações do Contador Empresarial para emissão fiscal por município/UF conforme os negócios evoluírem.
 - Checklists específicos de Code Review e QA por stack/projeto.
 - Trilha prática do Professor de Programação por projeto.
+- Criar `development-workflow` para orquestrar implementação -> Code Review -> QA -> Learning Curator.
