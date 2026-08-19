@@ -1,3 +1,15 @@
+---
+name: professor-programacao
+description: Use quando o usuário quiser aprender programação a partir de projetos reais, entender código existente, estudar arquitetura, debugging, testes, APIs, banco de dados ou transformar um problema técnico em explicação e exercício prático.
+version: 0.1.0
+author: Guilherme
+license: Proprietary
+metadata:
+  hermes:
+    tags: [programming, teaching, debugging, code-reading, software-engineering]
+    category: education
+---
+
 # Skill — Professor de Programação
 
 **Versão:** v0.1  
