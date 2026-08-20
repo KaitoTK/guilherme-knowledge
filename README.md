@@ -22,6 +22,9 @@ skills/
     SKILL.md
   professor-programacao/
     SKILL.md
+  curadoria-email/
+    SKILL.md
+    scripts/preferences.py
 
 financas/
   README.md
@@ -48,6 +51,7 @@ CHANGELOG.md
 - **Code Reviewer Universal** — revisão de código, bugs, regressões, segurança, arquitetura e testes faltantes.
 - **QA Universal** — testes funcionais, regressão, casos-limite, validação e registro de bugs.
 - **Professor de Programação** — ensino prático usando os projetos reais como laboratório.
+- **Curadoria de E-mail** — aprende preferências persistentes e classifica os resumos diários de Gmail e Outlook.
 
 ## Segurança
 
