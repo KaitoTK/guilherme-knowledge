@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6 — curadoria persistente de e-mails
+
+- Adicionada a skill **Curadoria de E-mail** para aprender regras confirmadas de prioridade e aplicá-las aos resumos diários de Gmail e Outlook.
+- Adicionado armazenamento local auditável, fora do Git, com permissões restritas e sem conteúdo integral de mensagens ou credenciais.
+- Adicionados critérios para urgentes, importantes, informativos, suspeitos e resultados parciais quando uma conta falhar.
+- Preparado o carregamento pela Athena diretamente de `skills/curadoria-email` usando `skills.external_dirs`.
+
 ## v0.5 — compatibilidade Agent Skills, Codex e Athena
 
 - Adicionado frontmatter compatível com o padrão Agent Skills às skills **Contador Empresarial**, **Code Reviewer Universal**, **QA Universal** e **Professor de Programação**.
