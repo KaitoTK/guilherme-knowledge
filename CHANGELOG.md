@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.7 — QA e Code Review com gates e isolamento
+
+- Revisadas as skills **QA Universal** e **Code Reviewer Universal** para a versão 0.2.0.
+- Corrigido o frontmatter para manter `version` e `author` dentro de `metadata`.
+- Adicionados metadados `agents/openai.yaml` para descoberta e interface no Codex.
+- QA agora exige ambiente descartável para testes mutantes, evidência mínima, gates objetivos e critérios claros de veredito.
+- Adicionada referência progressiva para testes web/Docker, incluindo exposição de dados, concorrência, healthcheck e persistência.
+- Code Reviewer agora diferencia diff de snapshot, aplica gate anti-falso-positivo, usa prioridades P0-P3 e permanece estritamente read-only.
+- Endurecidos os templates de agentes Codex e corrigido o caminho pessoal de skills para `~/.codex/skills`.
+
 ## v0.6 — curadoria persistente de e-mails
 
 - Adicionada a skill **Curadoria de E-mail** para aprender regras confirmadas de prioridade e aplicá-las aos resumos diários de Gmail e Outlook.

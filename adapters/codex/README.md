@@ -17,7 +17,7 @@ Não criar cópias divergentes por ferramenta.
 O Codex carrega skills pessoais em:
 
 ```text
-$HOME/.agents/skills
+$HOME/.codex/skills
 ```
 
 Ele também suporta pastas de skill por link simbólico. Portanto, o clone local deste repositório pode continuar como fonte versionada e `$HOME/.agents/skills` apenas apontar para ele.
@@ -25,10 +25,10 @@ Ele também suporta pastas de skill por link simbólico. Portanto, o clone local
 Exemplo conceitual:
 
 ```text
-~/.agents/skills/code-reviewer -> ~/guilherme-knowledge/skills/code-reviewer
-~/.agents/skills/qa -> ~/guilherme-knowledge/skills/qa
-~/.agents/skills/professor-programacao -> ~/guilherme-knowledge/skills/professor-programacao
-~/.agents/skills/contador-empresarial -> ~/guilherme-knowledge/skills/contador-empresarial
+~/.codex/skills/code-reviewer -> ~/guilherme-knowledge/skills/code-reviewer
+~/.codex/skills/qa -> ~/guilherme-knowledge/skills/qa
+~/.codex/skills/professor-programacao -> ~/guilherme-knowledge/skills/professor-programacao
+~/.codex/skills/contador-empresarial -> ~/guilherme-knowledge/skills/contador-empresarial
 ```
 
 Assim, a atualização da fonte é apenas:
@@ -78,9 +78,9 @@ adapters/codex/agents/code-reviewer.toml
 adapters/codex/agents/qa.toml
 ```
 
-O Code Reviewer usa sandbox somente leitura. O QA usa workspace-write para permitir execução de testes que gerem caches/logs/artefatos, mas recebe instrução explícita para não editar código de aplicação.
+O Code Reviewer usa sandbox somente leitura. O QA usa workspace-write para permitir caches/logs/artefatos em ambientes descartáveis, mas não pode editar código de aplicação nem testar sobre dados, containers ou integrações operacionais.
 
-A configuração não fixa um modelo específico, para não acoplar os agentes a um modelo/preço que pode mudar. O Codex pode usar a configuração padrão vigente.
+A configuração herda o modelo do agente principal e fixa somente esforço de raciocínio alto para priorizar qualidade. Se o modelo escolhido não suportar esse esforço, ajuste ou remova `model_reasoning_effort`.
 
 ## Fluxo recomendado
 
