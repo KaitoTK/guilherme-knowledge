@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.7 — development workflow
+
+- Criada a skill **Development Workflow** para orquestrar implementação, Code Review, QA e Learning Curator.
+- Definidos gates explícitos de qualidade para impedir que código apenas escrito seja tratado como concluído.
+- Definida preferência por Reviewer e QA em contextos independentes do implementador quando a plataforma suportar subagentes.
+- Definido ciclo de correção com nova revisão e regressão proporcional ao risco.
+- Adicionado limite de três ciclos de correção sem convergência antes de escalar para decisão humana.
+- Definido relatório final com estados `READY FOR HUMAN APPROVAL`, `READY WITH RESERVATIONS`, `CHANGES REQUIRED` e `BLOCKED`.
+- Mantido o **Professor de Programação** fora dos gates automáticos; ele entra sob demanda para transformar mudanças, bugs e testes em aprendizado.
+- A conclusão do workflow não autoriza automaticamente merge, deploy ou ações destrutivas.
+
 ## v0.6 — learning system and lessons learned
 
 - Criada a skill **Learning Curator** para transformar incidentes e bugs resolvidos em conhecimento reutilizável sem promover hipóteses a fatos.
@@ -52,4 +63,4 @@
 - Especializações do Contador Empresarial para emissão fiscal por município/UF conforme os negócios evoluírem.
 - Checklists específicos de Code Review e QA por stack/projeto.
 - Trilha prática do Professor de Programação por projeto.
-- Criar `development-workflow` para orquestrar implementação -> Code Review -> QA -> Learning Curator.
+- Criar adapters/orientações específicas do `development-workflow` para Athena, Codex e ChatGPT conforme necessário.
