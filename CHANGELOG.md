@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.8 — learning system and development workflow
+
+- Criada a skill **Learning Curator** para transformar incidentes e bugs investigados em conhecimento reutilizável sem promover hipóteses a fatos.
+- Criada a base `knowledge/lessons-learned/` com template versionado e separação entre `verification`, `confidence`, `lifecycle` e `solution_status`.
+- Criada a documentação `knowledge/projects/README.md` para conhecimento específico de cada sistema.
+- Registrada a primeira lição real da Athena sobre permissões efetivas de diretórios de Skills.
+- Criada a skill **Development Workflow** para orquestrar implementação, Code Review, QA e Learning Curator.
+- O workflow consome os vereditos atuais do Reviewer (`Aprovar`, `Aprovar com observações`, `Solicitar alterações`, `Bloquear`) e do QA (`Aprovado`, `Aprovado com ressalvas`, `Reprovado`, `Bloqueado`).
+- Reviewer permanece read-only; QA respeita isolamento para testes mutantes e evidência dinâmica.
+- Adicionado limite de três ciclos sem convergência antes de escalar para decisão humana.
+- Estados finais do workflow: `READY FOR HUMAN APPROVAL`, `READY WITH RESERVATIONS`, `CHANGES REQUIRED` e `BLOCKED`.
+- O **Professor de Programação** permanece fora dos gates automáticos e entra sob demanda para transformar o trabalho real em aprendizado.
+- A conclusão do workflow não autoriza automaticamente merge, deploy ou ações destrutivas.
+
 ## v0.7 — QA e Code Review com gates e isolamento
 
 - Revisadas as skills **QA Universal** e **Code Reviewer Universal** para a versão 0.2.0.
@@ -57,3 +71,4 @@
 - Especializações do Contador Empresarial para emissão fiscal por município/UF conforme os negócios evoluírem.
 - Checklists específicos de Code Review e QA por stack/projeto.
 - Trilha prática do Professor de Programação por projeto.
+- Adapters específicos do `development-workflow` para Athena, Codex e ChatGPT conforme necessário.
