@@ -1,10 +1,10 @@
 ---
 name: learning-curator
-description: Use quando um problema real tiver sido investigado e resolvido e for necessário decidir se a experiência deve virar conhecimento reutilizável, classificando evidências, evitando duplicatas e registrando uma lição aprendida com contexto, causa, solução, validação e prevenção.
-version: 0.1.0
-author: Guilherme
+description: Use quando um problema real tiver sido investigado e houver evidência suficiente para decidir se a experiência deve virar conhecimento reutilizável, classificando causa, confiança, ciclo de vida e validação da solução sem promover hipóteses a fatos.
 license: Proprietary
 metadata:
+  version: 0.1.0
+  author: Guilherme
   hermes:
     tags: [learning, lessons-learned, knowledge-management, debugging, continuous-improvement]
     category: knowledge-management
