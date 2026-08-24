@@ -24,6 +24,8 @@ skills/
     SKILL.md
   learning-curator/
     SKILL.md
+  development-workflow/
+    SKILL.md
 
 knowledge/
   lessons-learned/
@@ -57,6 +59,7 @@ CHANGELOG.md
 - **QA Universal** — testes funcionais, regressão, casos-limite, validação e registro de bugs.
 - **Professor de Programação** — ensino prático usando os projetos reais como laboratório.
 - **Learning Curator** — transforma problemas resolvidos e validados em conhecimento reutilizável sem confundir hipótese com fato.
+- **Development Workflow** — orquestra implementação, Code Review, QA e curadoria de aprendizado, com gates e evidência explícitos.
 
 ## Modelo de conhecimento
 
@@ -76,6 +79,18 @@ Uma falha isolada não deve modificar automaticamente uma skill. O fluxo recomen
 ```text
 erro real -> investigação -> solução validada -> Learning Curator -> Lesson Learned -> padrão recorrente -> proposta de mudança na Skill
 ```
+
+## Fluxo de desenvolvimento
+
+Quando `development-workflow` for solicitado, o fluxo padrão é:
+
+```text
+entender -> implementar -> Code Review -> corrigir se necessário -> QA -> corrigir/regredir se necessário -> Learning Curator -> aprovação humana
+```
+
+O **Professor de Programação** fica fora dos gates automáticos e pode ser chamado quando o objetivo for transformar o trabalho real em aprendizado.
+
+A conclusão do workflow não autoriza automaticamente merge, deploy ou ações destrutivas.
 
 ## Segurança
 
