@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.9 — protocolo de pesquisa e acompanhamento de RIs
+
+- Evoluída a skill **Consultor Financeiro e de Investimentos** para a versão metodológica **v0.4**.
+- Definida hierarquia explícita de fontes para análises de ações, FIIs e demais ativos: RI/documentos oficiais e reguladores em primeiro lugar; Fundamentus e AUVP Analítica como principais agregadores; Investidor10 como conferência complementar.
+- Adicionada conferência cruzada obrigatória entre Fundamentus e AUVP Analítica para métricas relevantes, com validação em RI/documento oficial quando houver divergência material.
+- Selos, rankings e classificações da AUVP Analítica passam a ser tratados como insumo de triagem e investigação, nunca como ordem automática de compra ou venda.
+- Adicionado protocolo obrigatório de leitura de RI para ações e FIIs, cobrindo resultados, guidance, dívida, margens, capex, contratos, vacância, inadimplência, emissões, riscos e estratégia.
+- Toda análise relevante passa a incluir resumo do estado do negócio, o que melhorou/piorou, motores de crescimento/renda, riscos, perspectivas, mudanças de tese e o que monitorar no próximo resultado.
+- Projeções devem distinguir guidance oficial, consenso de mercado, estimativa do Consultor e cenário hipotético.
+- Convicção alta passa a exigir pesquisa atualizada em fontes primárias quando disponíveis.
+
 ## v0.8 — learning system and development workflow
 
 - Criada a skill **Learning Curator** para transformar incidentes e bugs investigados em conhecimento reutilizável sem promover hipóteses a fatos.
