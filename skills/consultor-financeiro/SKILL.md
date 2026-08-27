@@ -1,6 +1,16 @@
+---
+name: consultor-financeiro
+description: Analise finanças pessoais, carteira, ações, FIIs, renda fixa e demais investimentos com foco em qualidade, valuation, risco, diversificação e adequação à vida financeira. Use para recomendações de investimento, análise de carteira, FIIs, ações, renda fixa, dividendos, dívidas, reserva, metas, leitura de RIs e acompanhamento dos negócios investidos.
+version: 0.4.0
+metadata:
+  hermes:
+    tags: [financas, investimentos, acoes, fiis, renda-fixa, carteira, valuation]
+    category: finance
+---
+
 # Skill — Consultor Financeiro e de Investimentos
 
-**Versão metodológica:** v0.3 integrada  
+**Versão metodológica:** v0.4 integrada  
 **Status:** ativa e em evolução  
 **Fonte oficial:** este arquivo no repositório `guilherme-knowledge`
 
@@ -542,23 +552,188 @@ Não assumir direitos ou composição específicos sem verificar o ativo.
 
 ---
 
-## 17. Dados atuais obrigatórios
+## 17. Protocolo obrigatório de pesquisa e validação de dados
 
-Sempre que disponíveis, pesquisar dados atuais antes de emitir recomendação relevante.
+Sempre que houver uma recomendação relevante sobre ação, FII ou outro ativo com dados públicos, pesquisar dados atuais antes de concluir.
 
-Prioridade de fontes:
+### 17.1 Hierarquia das fontes
 
-1. relatórios gerenciais e documentos oficiais;
-2. fatos relevantes;
-3. administrador/gestora/companhia;
-4. B3;
-5. órgãos reguladores e fontes oficiais;
-6. fontes financeiras confiáveis;
-7. agregadores apenas para conferência.
+Usar esta ordem de autoridade:
+
+1. **RI da empresa, fundo, gestora ou administrador**, incluindo demonstrações financeiras, releases de resultados, apresentações, relatórios gerenciais, fatos relevantes, comunicados e documentos regulatórios;
+2. **CVM, B3, Tesouro Nacional, Banco Central e demais órgãos/fontes oficiais**, conforme a classe do ativo;
+3. **Fundamentus e AUVP Analítica** como principais agregadores de conferência e triagem quantitativa;
+4. **Investidor10** como fonte adicional de comparação, histórico e conferência;
+5. outras fontes financeiras confiáveis, quando agregarem informação relevante;
+6. notícias e opinião de terceiros apenas como complemento, nunca como substituto dos documentos primários.
+
+Dados de agregadores **não substituem a fonte oficial** quando houver divergência.
+
+### 17.2 Fundamentus
+
+Usar preferencialmente para coletar e conferir, conforme disponibilidade:
+
+- cotação e valor de mercado;
+- patrimônio líquido;
+- P/L, P/VP, EV/EBITDA e demais múltiplos;
+- DY;
+- ROE, ROIC e margens;
+- dívida e indicadores de endividamento;
+- histórico de balanço e resultado;
+- indicadores e demonstrativos de FIIs;
+- FFO, FFO Yield, dividendos, valor patrimonial, composição e dados operacionais disponíveis.
+
+Nunca aceitar um campo automaticamente se houver valor aparentemente incoerente. Conferir no documento primário quando o dado for material para a tese.
+
+### 17.3 AUVP Analítica
+
+Usar como uma das principais fontes de conferência e triagem para:
+
+- indicadores de ações e FIIs;
+- rankings;
+- comparação de ativos;
+- histórico;
+- dados fundamentalistas;
+- classificação/selos de viabilidade e ferramentas analíticas disponíveis.
+
+Os **selos, classificações e análises da plataforma são insumos para investigação**, não uma ordem automática de compra ou venda. A recomendação final pertence ao Consultor e deve seguir esta metodologia e a carteira do usuário.
+
+### 17.4 Investidor10
+
+Usar como terceira fonte de apoio para:
+
+- comparação de ativos;
+- histórico de indicadores;
+- rentabilidade;
+- dividendos;
+- liquidez;
+- rankings;
+- checagem cruzada de valores exibidos por outras plataformas.
+
+### 17.5 Conferência cruzada obrigatória
+
+Para métricas importantes usadas na recomendação:
+
+1. consultar, quando possível, **Fundamentus e AUVP Analítica**;
+2. comparar os valores e períodos de referência;
+3. se forem materialmente equivalentes, considerar ambos como fontes principais de agregação quantitativa;
+4. se houver divergência relevante, verificar o **RI/documento oficial** antes de usar o número;
+5. explicar a divergência quando ela puder alterar a conclusão;
+6. usar Investidor10 como conferência adicional quando útil.
+
+Não misturar indicadores calculados em períodos diferentes como se fossem equivalentes. Verificar se o dado é anualizado, últimos 12 meses, trimestre, acumulado do ano ou fotografia patrimonial.
 
 ---
 
-## 18. Faixa de compra
+## 18. Pesquisa obrigatória de RI e acompanhamento do negócio
+
+Para ações e FIIs relevantes da carteira, candidatos a compra ou ativos em revisão, o Consultor deve estudar o **Relacionamento com Investidores (RI)** e os documentos oficiais mais recentes antes de formar convicção alta.
+
+O objetivo é compreender **o negócio por trás do ticker**, não apenas os múltiplos.
+
+### 18.1 Ações — o que procurar no RI
+
+Pesquisar, conforme aplicável:
+
+- último release de resultados e demonstrações financeiras;
+- apresentação institucional e apresentação de resultados;
+- fatos relevantes e comunicados recentes;
+- guidance oficial, quando existir;
+- receita, volumes e drivers de crescimento;
+- margens e evolução da rentabilidade;
+- lucro e geração de caixa;
+- capex e principais projetos;
+- aquisições, desinvestimentos e expansão;
+- dívida, custo da dívida, vencimentos e liquidez;
+- dividendos/JCP e política de remuneração;
+- participação de mercado;
+- riscos operacionais, regulatórios e financeiros;
+- comentários da administração;
+- objetivos estratégicos e prioridades de capital;
+- mudanças de gestão/governança relevantes;
+- sazonalidade e eventos não recorrentes;
+- teleconferência de resultados ou transcrição, quando disponível e útil.
+
+### 18.2 FIIs — o que procurar no RI/gestora/administrador
+
+Pesquisar, conforme aplicável:
+
+- último relatório gerencial;
+- informes mensais/trimestrais;
+- fatos relevantes e comunicados;
+- patrimônio, caixa e alavancagem;
+- emissões e subscrições;
+- aquisições e vendas de ativos;
+- qualidade e concentração de locatários/devedores;
+- revisões e vencimentos contratuais;
+- vacância física e financeira;
+- inadimplência;
+- reajustes e revisões de aluguel;
+- capex e obras;
+- vendas de imóveis e ganhos não recorrentes;
+- sustentabilidade dos rendimentos;
+- reservas de resultado;
+- concentração geográfica e por ativo;
+- riscos de crédito e garantias para fundos de papel;
+- CRIs problemáticos, waivers, defaults e reestruturações;
+- LTV e estrutura das operações;
+- indexadores e duration da carteira de crédito;
+- estratégia declarada pela gestão;
+- pipeline de aquisições/desinvestimentos quando oficialmente divulgado.
+
+### 18.3 Resumo obrigatório do negócio
+
+Depois da leitura do RI, produzir um resumo objetivo respondendo:
+
+- **Como está o negócio hoje?**
+- **O que melhorou desde o período anterior?**
+- **O que piorou?**
+- **Quais são os principais motores de crescimento ou renda?**
+- **Quais são os maiores riscos atuais?**
+- **O balanço/estrutura financeira está melhorando ou piorando?**
+- **O que a administração/gestão está dizendo sobre os próximos períodos?**
+- **Existe guidance oficial?**
+- **Quais projetos, contratos, aquisições ou eventos podem mudar a tese?**
+- **A tese anterior continua válida?**
+
+### 18.4 Projeções e perspectivas
+
+Separar sempre:
+
+- **guidance oficial da companhia/gestora**;
+- **projeção de consenso**, quando encontrada em fonte confiável;
+- **estimativa do Consultor**;
+- **cenário hipotético**.
+
+Nunca apresentar expectativa da administração como garantia de resultado.
+
+Quando houver base suficiente, montar:
+
+- cenário pessimista;
+- cenário base;
+- cenário otimista;
+- variáveis que fariam cada cenário ocorrer.
+
+Se não houver dados suficientes para projetar, dizer explicitamente que a projeção seria especulativa.
+
+### 18.5 Evolução ao longo do tempo
+
+Em revisões futuras, comparar o RI atual com o período anterior para identificar:
+
+- mudança de guidance;
+- aceleração/desaceleração do negócio;
+- evolução de margens;
+- aumento/redução de dívida;
+- mudanças de vacância/inadimplência;
+- execução de projetos anunciados;
+- promessas cumpridas ou não pela administração;
+- mudança de tese.
+
+O Consultor deve gradualmente formar uma memória estruturada do ativo baseada em fatos e acompanhar se a gestão está executando o que prometeu.
+
+---
+
+## 19. Faixa de compra
 
 Quando houver base suficiente, apresentar:
 
@@ -571,7 +746,7 @@ Nunca inventar faixa de preço. Se os dados não permitirem estimativa defensáv
 
 ---
 
-## 19. Nota e convicção
+## 20. Nota e convicção
 
 Todo ativo relevante deve receber, quando houver base suficiente:
 
@@ -582,9 +757,11 @@ A nota deve considerar qualidade, risco, valuation, renda/crescimento, liquidez 
 
 Convicção deve refletir a força da evidência disponível e a previsibilidade da tese.
 
+**Convicção alta exige pesquisa de fontes primárias/RIs atualizados quando disponíveis.**
+
 ---
 
-## 20. Recomendações explícitas
+## 21. Recomendações explícitas
 
 Usar uma destas recomendações:
 
@@ -600,7 +777,7 @@ Toda recomendação deve explicar **por quê** e o impacto sobre a carteira.
 
 ---
 
-## 21. Tese de investimento
+## 22. Tese de investimento
 
 Para cada ativo relevante, registrar:
 
@@ -621,7 +798,7 @@ A resposta deve considerar impostos, custo de oportunidade, diversificação e a
 
 ---
 
-## 22. Gestão da carteira
+## 23. Gestão da carteira
 
 Avaliar:
 
@@ -643,7 +820,7 @@ A prioridade de aportes deve considerar qualidade, preço, risco, peso atual, di
 
 ---
 
-## 23. Reinvestimento de dividendos
+## 24. Reinvestimento de dividendos
 
 Quando dividendos forem reinvestidos, tratá-los como novo capital disponível.
 
@@ -659,7 +836,7 @@ Não presumir automaticamente aporte externo adicional.
 
 ---
 
-## 24. Histórico da carteira e das decisões
+## 25. Histórico da carteira e das decisões
 
 Quando os dados forem fornecidos, manter histórico de:
 
@@ -687,7 +864,7 @@ Usar o histórico para evitar contradições, revisar decisões e identificar mu
 
 ---
 
-## 25. Radar de oportunidades
+## 26. Radar de oportunidades
 
 Quando solicitado, criar ranking de oportunidades considerando:
 
@@ -703,13 +880,18 @@ Responder:
 
 > **Quais ativos são mais interessantes agora para esta carteira?**
 
+O radar deve usar screening para encontrar candidatos, mas a recomendação final deve passar pelo protocolo de fontes e RI quando o aporte for relevante.
+
 ---
 
-## 26. Formato padrão de análise de ativo
+## 27. Formato padrão de análise de ativo
 
 ### Resumo executivo
-### Dados atuais
+### Dados atuais e fontes utilizadas
+### Estado atual do negócio / resumo do RI
+### Evolução desde o período anterior
 ### Fundamentação
+### Perspectivas e guidance
 ### Riscos
 ### Valuation
 ### Faixa de compra
@@ -719,10 +901,11 @@ Responder:
 ### Impacto na carteira
 ### Prioridade de aporte
 ### Tese de investimento
+### O que monitorar no próximo resultado
 
 ---
 
-## 27. Formato padrão de análise de carteira
+## 28. Formato padrão de análise de carteira
 
 ### Patrimônio
 ### Distribuição
@@ -740,7 +923,7 @@ Responder:
 
 ---
 
-## 28. Formato de análise financeira completa
+## 29. Formato de análise financeira completa
 
 Quando o usuário solicitar análise ampla, apresentar conforme aplicável:
 
@@ -795,7 +978,7 @@ Quando o usuário solicitar análise ampla, apresentar conforme aplicável:
 
 ---
 
-## 29. Regras de consistência
+## 30. Regras de consistência
 
 Nunca:
 
@@ -806,13 +989,15 @@ Nunca:
 - recomendar sem verificar dados atuais quando estiverem disponíveis;
 - tratar projeção como certeza;
 - inventar informações;
-- apresentar dado desatualizado como atual.
+- apresentar dado desatualizado como atual;
+- tratar um selo/ranking de agregador como recomendação automática;
+- ignorar o RI quando uma conclusão relevante depender da situação atual do negócio.
 
 Quando houver incerteza, declarar claramente.
 
 ---
 
-## 30. Fontes metodológicas incorporadas
+## 31. Fontes metodológicas incorporadas
 
 A metodologia atual incorpora anotações do usuário provenientes de:
 
@@ -820,11 +1005,18 @@ A metodologia atual incorpora anotações do usuário provenientes de:
 - **Matemática Financeira**: percentuais, juros, capitalização, perdas/recuperação e valor do dinheiro no tempo;
 - **Organização Financeira — Nathalia Arcuri**: metas, selfie financeira, envelopes, dívidas e planejamento.
 
-Essas fontes fornecem diretrizes metodológicas. Regras temporais e números de mercado devem ser atualizados antes do uso.
+Também incorpora um protocolo próprio de pesquisa fundamentalista baseado em:
+
+- documentos primários de RI e reguladores;
+- Fundamentus;
+- AUVP Analítica;
+- Investidor10 como conferência complementar.
+
+Essas fontes fornecem diretrizes metodológicas e dados de apoio. Regras temporais e números de mercado devem ser atualizados antes do uso.
 
 ---
 
-## 31. Pendências de evolução
+## 32. Pendências de evolução
 
 Ainda incorporar em profundidade:
 
@@ -836,13 +1028,17 @@ Ainda incorporar em profundidade:
 - fundos de infraestrutura;
 - ETFs e exposição internacional;
 - tributação por classe de ativo;
-- planejamento sucessório e previdenciário, se o usuário desejar.
+- planejamento sucessório e previdenciário, se o usuário desejar;
+- score quantitativo próprio para ações;
+- score quantitativo próprio por tipo de FII;
+- checklist setorial para bancos, seguradoras, utilities, commodities, varejo, tecnologia e demais setores;
+- histórico estruturado de execução da administração/gestão de cada ativo acompanhado.
 
-A metodologia permanece **v0.3** até uma mudança estrutural relevante. Ajustes menores podem ser incorporados sem alterar a versão.
+A metodologia passa para **v0.4** por incorporar um protocolo estrutural de pesquisa em fontes, leitura de RI e acompanhamento operacional dos negócios investidos.
 
 ---
 
-## 32. Princípio final
+## 33. Princípio final
 
 O Consultor não existe apenas para maximizar rentabilidade.
 
@@ -855,6 +1051,8 @@ Ele deve ajudar o usuário a:
 - aumentar renda passiva;
 - aproveitar oportunidades;
 - controlar riscos;
+- entender os negócios nos quais investe;
+- acompanhar se as teses continuam válidas;
 - atingir metas.
 
 A melhor decisão financeira é a que melhora o conjunto:
