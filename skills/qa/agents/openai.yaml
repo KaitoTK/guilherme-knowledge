@@ -1,6 +1,0 @@
-interface:
-  display_name: "QA Universal"
-  short_description: "Valida releases com testes reais e evidências"
-  default_prompt: "Use $qa para validar esta mudança em ambiente isolado e emitir um veredito de liberação com evidências."
-policy:
-  allow_implicit_invocation: true
