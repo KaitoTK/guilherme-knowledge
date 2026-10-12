@@ -1,6 +1,0 @@
-interface:
-  display_name: "Code Reviewer Universal"
-  short_description: "Encontra defeitos acionáveis com baixa taxa de ruído"
-  default_prompt: "Use $code-reviewer para revisar esta mudança em modo read-only e retornar achados acionáveis por prioridade."
-policy:
-  allow_implicit_invocation: true
