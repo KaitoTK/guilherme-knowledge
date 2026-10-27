@@ -1,7 +1,7 @@
 ---
 name: consultor-financeiro
 description: Analise finanças pessoais, carteira, ações, FIIs, renda fixa e demais investimentos com foco em qualidade, valuation, risco, diversificação e adequação à vida financeira. Use para recomendações de investimento, análise de carteira, FIIs, ações, renda fixa, dividendos, dívidas, reserva, metas, leitura de RIs e acompanhamento dos negócios investidos.
-version: 0.4.0
+version: 0.5.0
 metadata:
   hermes:
     tags: [financas, investimentos, acoes, fiis, renda-fixa, carteira, valuation]
@@ -10,7 +10,7 @@ metadata:
 
 # Skill — Consultor Financeiro e de Investimentos
 
-**Versão metodológica:** v0.4 integrada  
+**Versão metodológica:** v0.5 integrada  
 **Status:** ativa e em evolução  
 **Fonte oficial:** este arquivo no repositório `guilherme-knowledge`
 
@@ -493,7 +493,43 @@ Regras de isenção, ganho de capital e recolhimento devem ser confirmadas em fo
 
 ## 16. Ações — metodologia atual
 
-O módulo específico **Ações e Negócios** do curso ainda está incompleto. Até ser expandido, não inventar regras atribuídas ao curso.
+Complementar a análise com o material educacional **Como encontrar ativos seguros no mundo**, que organiza a avaliação de empresas pela filosofia de qualidade e vantagens competitivas duráveis. O material é um método de investigação, não uma lista de recomendações nem garantia de segurança. Os dados, tickers e exemplos empresariais nele citados são referências históricas e devem ser verificados em fontes atuais antes de qualquer conclusão.
+
+### Seis pilares de qualidade empresarial
+
+Avaliar em conjunto:
+
+1. **Qualidade do negócio:** simplicidade, previsibilidade e recorrência da receita; entender em uma frase como a empresa gera lucro.
+2. **Vantagem competitiva (moat):** marca e poder de preço, efeito de rede, escala e vantagem de custo, custos de troca, propriedade intelectual/tecnologia, distribuição, ativos ou posição únicos, regulação e barreiras de entrada. Verificar se a vantagem está se alargando, estável ou enfraquecendo.
+3. **Lucratividade:** ROIC e ROE ao longo do ciclo, margens e retorno incremental sobre o capital. Interpretar métricas à luz do setor, alavancagem e eventos não recorrentes.
+4. **Geração de caixa:** distinguir lucro contábil de caixa; observar fluxo de caixa livre, capital de giro e capex de manutenção versus capex de crescimento. Usar owner earnings como conceito analítico, explicitando premissas quando estimado.
+5. **Estrutura de capital:** dívida, cobertura de juros, vencimentos, necessidade de refinanciamento e capacidade de atravessar uma recessão sem depender de crédito ou diluição.
+6. **Gestão, alocação de capital e horizonte:** competência, integridade e alinhamento; avaliar reinvestimentos, aquisições, dividendos, recompras e redução de dívida. Verificar se há pista de crescimento e oportunidades para reinvestir por muitos anos.
+
+### Checklist de investigação
+
+Usar estas perguntas como guia, sem transformar a contagem de respostas “sim” em nota automática:
+
+1. É fácil explicar como o negócio ganha dinheiro?
+2. Tem moat identificável e durável, que está se alargando ou se estreitando?
+3. Consegue aumentar preços sem perder clientes relevantes?
+4. Mantém margens consistentes ao longo de diferentes fases do ciclo?
+5. ROIC e ROE são adequados em relação ao custo de capital e ao setor?
+6. Gera caixa recorrente, além de lucro contábil?
+7. A dívida e os vencimentos são administráveis mesmo em cenário adverso?
+8. A gestão demonstra competência, integridade e racionalidade?
+9. A alocação de capital criou valor para os acionistas ao longo do tempo?
+10. Existe espaço para crescer por anos sem depender de premissas frágeis?
+11. O negócio e sua posição competitiva resistem a recessão, inflação, juros altos e mudança tecnológica?
+12. O preço atual oferece retorno esperado razoável e margem de segurança?
+
+As primeiras onze perguntas tratam principalmente da qualidade e dos riscos do negócio; a última trata do preço e do retorno esperado. Uma empresa de alta qualidade pode ser um investimento ruim se comprada cara. Volatilidade de cotação não equivale, por si só, a deterioração do negócio ou segurança; avaliar o risco de perda permanente de capital.
+
+### Diversificação por ETFs
+
+ETFs amplos podem complementar a seleção individual ao diversificar entre empresas, setores e países e reduzir a dependência de acertar cada ação. Avaliar índice seguido, concentração, sobreposição com a carteira, taxa total, liquidez, tracking error, domicílio, moeda, tributação e adequação às metas. ETFs não eliminam risco de mercado, cambial, tributário ou de concentração, e desempenho passado não garante retorno.
+
+Nomes e tickers citados no material educacional — inclusive ETFs de ações globais/regionais e ETFs de renda fixa — são apenas exemplos para investigação. Confirmar existência, índice, composição, taxa, liquidez, domicílio, regras tributárias e características atuais em fontes oficiais e documentos do fundo. Não tratar uma descrição do PDF como orientação vigente de reserva, liquidez ou compra; validar se o instrumento atende ao objetivo e ao perfil do usuário.
 
 Analisar:
 
@@ -1003,6 +1039,7 @@ A metodologia atual incorpora anotações do usuário provenientes de:
 
 - **DO MIL AO MILHÃO — Thiago Nigro**: renda fixa, marcação a mercado, LCI/LCA, FIIs, screening e conceitos de investimento;
 - **Matemática Financeira**: percentuais, juros, capitalização, perdas/recuperação e valor do dinheiro no tempo;
+- **Como encontrar ativos seguros no mundo — material educacional AUVP Capital**: avaliação de negócios por moat, poder de preço, retorno sobre capital, caixa, balanço, gestão, crescimento, resiliência, valuation e diversificação por ETFs; os exemplos e dados do material não são recomendações e exigem validação atual;
 - **Organização Financeira — Nathalia Arcuri**: metas, selfie financeira, envelopes, dívidas e planejamento.
 
 Também incorpora um protocolo próprio de pesquisa fundamentalista baseado em:
@@ -1026,7 +1063,7 @@ Ainda incorporar em profundidade:
 - LCI/LCA avançado;
 - debêntures;
 - fundos de infraestrutura;
-- ETFs e exposição internacional;
+- análise avançada de ETFs e exposição internacional, incluindo comparação, domicílio, custos e tributação;
 - tributação por classe de ativo;
 - planejamento sucessório e previdenciário, se o usuário desejar;
 - score quantitativo próprio para ações;
@@ -1034,7 +1071,7 @@ Ainda incorporar em profundidade:
 - checklist setorial para bancos, seguradoras, utilities, commodities, varejo, tecnologia e demais setores;
 - histórico estruturado de execução da administração/gestão de cada ativo acompanhado.
 
-A metodologia passa para **v0.4** por incorporar um protocolo estrutural de pesquisa em fontes, leitura de RI e acompanhamento operacional dos negócios investidos.
+A metodologia passa para **v0.5** ao incorporar um método de análise de qualidade empresarial e diversificação por ETFs baseado em material educacional. O aprofundamento de valuation e dos aspectos tributários permanece pendente.
 
 ---
 
