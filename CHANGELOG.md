@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.10 — qualidade empresarial e diversificação por ETFs
+
+- Atualizada a skill **Consultor Financeiro e de Investimentos** para a versão metodológica **v0.5**.
+- Incorporados os seis pilares de qualidade empresarial: negócio, moat, lucratividade, geração de caixa, estrutura de capital, gestão/alocação de capital e horizonte de crescimento.
+- Adicionado checklist de 12 perguntas para avaliar empresas, separando qualidade do negócio e preço pago.
+- Incluídas diretrizes para avaliar moat, poder de precificação, owner earnings, capex de manutenção/crescimento, resiliência e margem de segurança.
+- Adicionadas orientações para considerar ETFs como complemento de diversificação, com checagem de índice, concentração, sobreposição, custos, liquidez, domicílio, moeda e tributação.
+- Reforçado que empresas, tickers, ETFs, taxas e dados do PDF são exemplos educacionais/históricos, não recomendações nem informações necessariamente atuais.
+
 ## v0.9 — protocolo de pesquisa e acompanhamento de RIs
 
 - Evoluída a skill **Consultor Financeiro e de Investimentos** para a versão metodológica **v0.4**.
