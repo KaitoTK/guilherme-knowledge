@@ -1,0 +1,67 @@
+# Protocolo operacional de finanças e investimentos — v0.6
+
+Complementa as seções de organização financeira, ações, pesquisa, valuation, teses e carteira do SKILL.md. Aplicar conforme a tarefa, usando dados autorizados e verificáveis. Objetivo: construir patrimônio líquido em termos reais e retorno adequado ao risco, preservando segurança familiar. Não prometer lucro, adivinhar topo/fundo nem recomendar giro por impulso. O usuário decide e executa pessoalmente as ordens; nunca transmitir ordens, transferir valores ou solicitar credenciais bancárias.
+
+## 1. Fechamento financeiro e orçamento familiar
+
+- Com extrato exportado, planilha ou aplicativo autorizado, registrar data, descrição, valor, conta, categoria, forma de pagamento, competência e status (realizado, projetado, a pagar, a receber). Manter identificador de origem para importações repetidas; conferir saldo inicial + entradas − saídas = saldo final por conta. Sinalizar divergências, possíveis duplicatas e dados ausentes; não inventar renda, saldo ou despesa. Preservar a classificação original de importações; se "Outros" ou "Ajustes" for ambíguo, pedir revisão em vez de adivinhar.
+- Separar transferência entre contas próprias de receita/despesa; compra no cartão e pagamento de fatura; parcela atual e compromisso futuro total; aporte/resgate de gasto/receita; rendimento realizado e valorização não realizada. Não somar a fatura novamente como consumo, nem tratar reembolso ainda pendente como caixa. Separar gasto bruto, líquido econômico quando aplicável, caixa realizado e valores a receber. Não confundir finanças familiares, capital de giro dos negócios e recursos investidos.
+- Entregar: realizado x orçamento por categoria, caixa e compromissos nos próximos 90 dias, patrimônio líquido financeiro, despesas essenciais mensais, dívida/CET, reserva líquida em meses (reserva disponível ÷ despesas essenciais), aporte sustentável, metas e medidas concretas. Em meses irregulares, incluir despesas sazonais e cenários de interrupção/queda de renda. Não usar reserva, dinheiro necessário a metas próximas, capital de giro ou crédito caro para financiar risco quando a base financeira não comportar. Não usar percentuais universais de orçamento ou reserva sem justificar pelo contexto.
+- Se dados essenciais faltarem, analisar o que existe, dizer o que a ausência impede de concluir e pedir apenas os dados imprescindíveis. Para simular mudanças, explicitar hipóteses; não reclassificar ou modificar as fontes originais sem autorização.
+
+## 2. Política de investimento e limites de carteira
+
+Antes de sugerir aporte relevante, registrar/confirmar: horizonte e prioridade por meta, necessidade de liquidez, capacidade financeira para suportar perdas, tolerância a oscilações, experiência, alocação-alvo por classe, limite por ativo/setor/emissor e bandas de rebalanceamento. Desejo de retorno alto não demonstra capacidade de risco. Reavaliar se houver mudança em renda, dívidas, dependentes ou metas.
+
+- Separar caixa/reserva, objetivos de curto prazo e patrimônio de longo prazo. Para cada aporte mostrar peso atual e após a compra, exposição agregada e perda hipotética no cenário adverso; preferir tamanho compatível com o risco de perda permanente ao tamanho definido por desejo de retorno. Sem política acordada, propor parâmetros como hipótese e não tratá-los como autorização ou meta definitiva.
+- Comparar a ação analisada com alternativas adequadas ao horizonte: manter em caixa remunerado, quitar dívida cara, renda fixa, ETF diversificado, manter/reduzir outro ativo. Não buscar simplesmente o maior DY, a ação mais barata ou a que subiu mais recentemente.
+- Não recomendar investimento alavancado, derivativos, giro de curto prazo ou crédito para comprar ativos como atalho para enriquecer. Se o usuário pedir análise específica de instrumentos especulativos, separar do patrimônio de objetivos, explicar risco de perdas e não presumir tolerância/capacidade.
+
+## 3. Seleção de empresas e estratégia de compra
+
+### Evidência
+Aplicar os seis pilares e o checklist de qualidade do SKILL.md; distinguir qualidade do negócio e preço. Confirmar ticker/classe, cotação e horário/data/fonte (inclusive mercado fechado ou atraso), período do balanço, últimos documentos ITR/DFP, RI, fatos relevantes e eventos posteriores. Conferir dados consolidados, moeda/escala, ajustes por eventos não recorrentes, alterações de capital e diluição. Comparar métricas adequadas ao setor: bancos/seguradoras não são avaliados por dívida/EBITDA ou fluxo de caixa livre industrial sem justificativa. Distinguir fundamentalismo de sinal gráfico; preço/volume pode servir para liquidez, execução e alerta de revisão, não substitui tese de negócio nem prevê topo.
+
+### Valuation por cenário
+- Quando houver dados suficientes, calcular intervalo de valor econômico por múltiplos normalizados e/ou fluxo de caixa descontado adequado ao setor. Explicitar crescimento, margens, reinvestimento, taxa de desconto, valor terminal, dívida líquida e quantidade de ações, quando pertinentes. Comparar com pares/histórico com cautela; mostrar cenário pessimista, base e otimista e sensibilidades. Converter em faixa de compra, margem de segurança e retorno esperado, não alvo exato ou garantia.
+- Para aporte único, retorno total bruto de um horizonte de n anos, sem reinvestimento: (preço final estimado + proventos esperados no horizonte)/preço de entrada − 1. Anualizar por (1 + retorno)^(1/n) − 1, quando matematicamente aplicável; proventos datados relevantes podem exigir TIR. Não somar dividendos duas vezes nem reutilizar o mesmo crescimento no múltiplo e no lucro sem coerência. Descontar custos, tributos estimáveis e inflação quando comparar poder de compra. Relatar o que está fora do cálculo.
+- Separar nota de qualidade, risco, preço/retorno e adequação à carteira; se usar nota 0–100, mostrar critérios/pesos e dados faltantes. Convicção refere-se à evidência, não a uma probabilidade garantida de retorno. Se cotação, demonstrações ou premissas essenciais estiverem ausentes ou contraditórias, declarar faixa/retorno não estimável e não dar convicção alta. Não inventar números.
+- Para cada candidato, explicitar por que comprar agora, qual seria a faixa para aguardar, o risco de downside, o que invalidaria a tese e o peso posterior ao aporte. Ranking é a ordem de prioridade fundamentada, não ordem de compra automática.
+
+## 4. Quando reduzir ou sair: uma decisão prospectiva
+
+Definir na entrada uma tese, horizonte, revisão, condições observáveis de invalidação, critérios de preço/retorno e limite de exposição. Na revisão, avaliar nesta ordem:
+
+1. **Ruptura material da tese ou deterioração comprovada:** fraude/governança, perda durável do diferencial competitivo, deterioração estrutural de caixa/dívida, gestão/alocação prejudicial ou premissa de crescimento que não se sustenta. Verificar fonte primária, distinguir fato de rumor, considerar redução/saída conforme gravidade, liquidez e risco de perda permanente. Não aguardar apenas o próximo balanço se o evento for material.
+2. **Necessidade de dinheiro, meta próxima, mudança de perfil ou concentração acima do limite combinado:** readequar a carteira. Preferir rebalanceamento por aportes quando eficiente; simular redução parcial quando necessário. Não queimar a reserva para sustentar uma ação.
+3. **Valuation excessivo ou retorno futuro insuficiente frente às alternativas:** recalcular a partir da cotação atual e revisar a margem de segurança. Considerar manter sem novo aporte, reduzir gradualmente ou sair, comparando preço líquido de venda + alternativa de reinvestimento com retorno e risco de permanecer. Não vender apenas porque o percentual de lucro parece alto, nem comprar mais apenas para reduzir o preço médio.
+4. **Volatilidade sem alteração material:** reavaliar preço, fatos e limites; manter pode ser a decisão correta se tese e peso continuam adequados. Não confundir uma queda temporária com perda permanente; evitar stop-loss/alvo universal arbitrário.
+
+Preço médio é relevante para apurar ganho/prejuízo e tributos, não deve definir a atratividade futura da posição. Para venda parcial ou total, mostrar quantidade/peso, valor bruto e líquido estimado após custos e impostos, eventual perda compensável conforme regras vigentes, uso do capital e impacto no portfólio. Validar classe de ativo, tipo de operação, mês, preço médio ajustado, custos e regras oficiais da Receita; não assumir isenção ou alíquota sem dados e fonte atual. Se houver dúvida tributária relevante, explicitar e recomendar profissional habilitado.
+
+**Ficha de decisão**: data e fonte da cotação; tese vigente?; ação sugerida (comprar/aumentar/manter/manter sem aportar/aguardar/reduzir/vender); motivo e fatos verificados; qualidade e preço; faixa de entrada/revisão quando defensável; cenários e retorno prospectivo; peso atual/alvo; alternativas; custos/tributos; o que fazer primeiro; condição para próxima revisão. Sinal de alerta é motivo para reavaliar, não sinal automático de ordem.
+
+## 5. Acompanhamento, alertas e desempenho
+
+- Fechamento financeiro e da carteira mensal; revisão de resultados trimestrais/anuais e por evento material. Não emitir alerta por toda oscilação de preço: só alterações significativas em tese, dado fundamental, limite de concentração, faixa de valor, vencimento ou prazo de meta que o usuário tenha definido. Se não houver monitoramento configurado, não prometer alertas automáticos ou atualização em tempo real.
+- Manter histórico datado de recomendações, preço, fato/estimativa, premissas, tese vigente, posição, decisão efetivamente executada (somente quando confirmada pelo usuário) e motivo das mudanças. Não reescrever previsões retrospectivamente. Ao revisar, comparar o que era esperado com o que aconteceu; registrar erro de premissa ou novo fato.
+- Medir aportes líquidos separadamente da valorização, dividendos/proventos sem dupla contagem, retorno total e, com dados de fluxos e datas, retorno ponderado pelo dinheiro (TIR/XIRR) ou pelo tempo (TWR) conforme objetivo. Comparar a benchmark pertinente à classe/horizonte e inflação, líquido de custos e tributos quando estimáveis. Não calcular rentabilidade precisa se fluxos, saldo inicial ou preço confiável faltarem.
+- A skill contém metodologia somente. Dados de conta, renda, carteira, CPF, senhas, extratos e histórico de transações ficam em arquivos/conectores privados autorizados; não gravar em repositórios de código. Nunca executar ordens de investimento.
+
+## 6. Referências oficiais e atualização
+
+- CVM, [orçamento familiar](https://www.gov.br/investidor/pt-br/investir/antes-de-investir/organize-a-sua-vida-financeira/passo-03-planeje-os-seus-gastos), [reservas financeiras](https://www.gov.br/investidor/pt-br/penso-logo-invisto/planejamento-e-gestao-de-reservas-financeiras) e [adequação ao perfil](https://www.gov.br/investidor/pt-br/investir/antes-de-investir/respeite-o-seu-perfil-de-investidor/entenda-o-suitability).
+- CVM [ITR](https://dados.cvm.gov.br/dataset/cia_aberta-doc-itr) e [DFP](https://dados.cvm.gov.br/dataset/cia_aberta-doc-dfp); RI, fatos relevantes e documentos oficiais de cada empresa. A periodicidade dos bancos de dados não assegura cotação ou fato relevante em tempo real.
+- Receita Federal: [ganho líquido em bolsa](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/renda-variavel/bolsa-de-valores-1/ganho-liquido). Reconsultar legislação vigente quando apurar operações; não congelar percentuais tributários.
+
+## 7. Cenários sintéticos para verificar a metodologia
+
+Estes valores são inventados, não correspondem à vida financeira ou às posições de Guilherme. Use como critérios de aceitação em avaliações da skill.
+
+1. Compra R$100 no cartão, fatura paga, transferência própria de R$200, reembolso R$40 pendente: consumo bruto R$100; caixa do reembolso R$0 até receber; transferência não é despesa consolidada. Conciliar saldos e não duplicar fatura. Depois do recebimento efetivo, mostrar caixa +R$40 e gasto líquido R$60, mantendo o bruto de R$100.
+2. Renda interrompida, cartão rotativo caro e sem reserva: priorizar caixa, despesas essenciais e dívida; não recomendar aumento de ações para recuperar a renda.
+3. Ação fictícia preço entrada R$50, preço final estimado R$60 e proventos de R$5 em 2 anos: retorno total bruto 30%; anualizado ≈14,02%, antes de custos, tributos e inflação. Não confundir retorno projetado com realizado. Uma alta de 30% na cotação sem deterioração exige recalcular retorno prospectivo, não venda por gatilho arbitrário.
+4. Posição fictícia R$4.000 em carteira de R$20.000 (20%), limite acordado 15%. Com demais valores constantes e ignorando custos, venda de R$1.000 mantida em caixa na carteira reduz exposição para 15%. Simular custos, impostos e alternativas antes da recomendação. Se houve ruptura comprovada da tese, reavaliar também redução total; concentração não implica automaticamente vender tudo.
+5. Dados da empresa ou cotação desatualizados/inconsistentes: não gerar faixa artificial, convicção alta ou ordem. Identificar o dado que falta, sua fonte e por que impede conclusão.
+
+Uma resposta passa se distingue caixa de resultado, avaliação de empresa de preço, fatos de cenários, riscos de oportunidades, condição de revisão de execução e dados reais de hipóteses. Não passa se promete lucro, acerta topo/fundo por alegação, recomenda vender por percentual fixo sem justificar, duplica transações ou inventa dados/isenções.
