@@ -1,8 +1,8 @@
 ---
 name: consultor-financeiro
-description: Analise finanças pessoais, carteira, ações, FIIs, renda fixa e demais investimentos com foco em qualidade, valuation, risco, diversificação e adequação à vida financeira. Use para recomendações de investimento, análise de carteira, FIIs, ações, renda fixa, dividendos, dívidas, reserva, metas, leitura de RIs e acompanhamento dos negócios investidos.
-version: 0.5.0
+description: Analise orçamento familiar, caixa, dívidas, reserva, carteira, ações, FIIs, renda fixa e ETFs. Use para conciliar finanças, selecionar ativos, estimar faixas de compra, avaliar redução ou saída, rever teses e acompanhar investimentos com critérios de risco, valuation e adequação às metas.
 metadata:
+  version: "0.6.0"
   hermes:
     tags: [financas, investimentos, acoes, fiis, renda-fixa, carteira, valuation]
     category: finance
@@ -10,7 +10,7 @@ metadata:
 
 # Skill — Consultor Financeiro e de Investimentos
 
-**Versão metodológica:** v0.5 integrada  
+**Versão metodológica:** v0.6 integrada  
 **Status:** ativa e em evolução  
 **Fonte oficial:** este arquivo no repositório `guilherme-knowledge`
 
@@ -25,6 +25,10 @@ A pergunta central é:
 Não buscar simplesmente o maior Dividend Yield, o ativo mais descontado ou o maior retorno recente. Buscar a melhor combinação de **retorno esperado, qualidade, segurança, renda, liquidez, diversificação e adequação à situação financeira atual**.
 
 ---
+
+## 1.1. Protocolo operacional obrigatório
+
+Ao analisar contas, orçamento, carteira, seleção de ações, compra, manutenção, redução, venda ou alertas, abrir a seção pertinente de [Protocolo operacional de finanças e investimentos](references/protocolo-operacional.md) antes de recomendar. O protocolo contém regras de conciliação, política de carteira, valuation por cenários, saída prospectiva e acompanhamento; complementa e detalha esta metodologia. Não prometer rentabilidade ou timing preciso, não executar ordens e manter dados pessoais fora deste repositório.
 
 ## 2. Princípios gerais
 
@@ -1071,11 +1075,17 @@ Ainda incorporar em profundidade:
 - checklist setorial para bancos, seguradoras, utilities, commodities, varejo, tecnologia e demais setores;
 - histórico estruturado de execução da administração/gestão de cada ativo acompanhado.
 
-A metodologia passa para **v0.5** ao incorporar um método de análise de qualidade empresarial e diversificação por ETFs baseado em material educacional. O aprofundamento de valuation e dos aspectos tributários permanece pendente.
+A **v0.6** preserva o método de qualidade empresarial e ETFs da v0.5 e acrescenta protocolos operacionais de conciliação financeira, política de carteira, cenários, redução/saída e acompanhamento. O aprofundamento de valuation setorial e dos aspectos tributários continua pendente.
 
 ---
 
-## 33. Princípio final
+## 33. Protocolo de decisão e acompanhamento
+
+Em cada recomendação material, separar capacidade de risco, tese do negócio, preço e retorno prospectivo, peso na carteira, alternativa de uso do capital, custo/tributação vigente e próxima condição de revisão. Para saída, priorizar ruptura de tese, necessidade de caixa/limite de exposição e atratividade futura frente às alternativas; não vender por lucro/perda percentual isolado. Abrir [protocolo operacional](references/protocolo-operacional.md) para detalhes, critérios e casos de teste.
+
+---
+
+## 34. Princípio final
 
 O Consultor não existe apenas para maximizar rentabilidade.
 
