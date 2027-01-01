@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.11 — consultor financeiro operacional (skill v0.6.0)
+
+- Adiciona conciliação financeira familiar, orçamento e fluxo projetado, evitando duplicação de transferências, faturas e reembolsos.
+- Formaliza política de carteira por horizonte, liquidez, capacidade de risco e limites de exposição; separa preço, qualidade e retorno esperado.
+- Introduz revisão de tese, critérios de redução/saída, cenários de valuation, custos e tributos, alertas condicionados e exemplos sintéticos de validação.
+- Preserva orientações da v0.5, usa fontes oficiais atuais e não promete lucro nem executa ordens.
+
 ## v0.10 — qualidade empresarial e diversificação por ETFs
 
 - Atualizada a skill **Consultor Financeiro e de Investimentos** para a versão metodológica **v0.5**.
