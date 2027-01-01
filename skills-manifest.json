@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "repo": "mattpocock/skills",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "skills": [
+        {
+          "name": "ask-matt",
+          "path": "skills/engineering/ask-matt"
+        },
+        {
+          "name": "code-review",
+          "path": "skills/engineering/code-review"
+        },
+        {
+          "name": "codebase-design",
+          "path": "skills/engineering/codebase-design"
+        },
+        {
+          "name": "diagnosing-bugs",
+          "path": "skills/engineering/diagnosing-bugs"
+        },
+        {
+          "name": "domain-modeling",
+          "path": "skills/engineering/domain-modeling"
+        },
+        {
+          "name": "grill-with-docs",
+          "path": "skills/engineering/grill-with-docs"
+        },
+        {
+          "name": "implement",
+          "path": "skills/engineering/implement"
+        },
+        {
+          "name": "implement-spec",
+          "path": "skills/engineering/implement-spec"
+        },
+        {
+          "name": "improve-codebase-architecture",
+          "path": "skills/engineering/improve-codebase-architecture"
+        },
+        {
+          "name": "pr",
+          "path": "skills/engineering/pr"
+        },
+        {
+          "name": "prototype",
+          "path": "skills/engineering/prototype"
+        },
+        {
+          "name": "research",
+          "path": "skills/engineering/research"
+        },
+        {
+          "name": "retro",
+          "path": "skills/engineering/retro"
+        },
+        {
+          "name": "setup-matt-pocock-skills",
+          "path": "skills/engineering/setup-matt-pocock-skills"
+        },
+        {
+          "name": "tdd",
+          "path": "skills/engineering/tdd"
+        },
+        {
+          "name": "to-spec",
+          "path": "skills/engineering/to-spec"
+        },
+        {
+          "name": "to-tickets",
+          "path": "skills/engineering/to-tickets"
+        },
+        {
+          "name": "triage",
+          "path": "skills/engineering/triage"
+        },
+        {
+          "name": "wayfinder",
+          "path": "skills/engineering/wayfinder"
+        },
+        {
+          "name": "wizard",
+          "path": "skills/engineering/wizard"
+        },
+        {
+          "name": "grill-me",
+          "path": "skills/productivity/grill-me"
+        },
+        {
+          "name": "grilling",
+          "path": "skills/productivity/grilling"
+        },
+        {
+          "name": "handoff",
+          "path": "skills/productivity/handoff"
+        },
+        {
+          "name": "teach",
+          "path": "skills/productivity/teach"
+        },
+        {
+          "name": "to-questionnaire",
+          "path": "skills/productivity/to-questionnaire"
+        },
+        {
+          "name": "wait-what",
+          "path": "skills/productivity/wait-what"
+        },
+        {
+          "name": "writing-for-agents",
+          "path": "skills/productivity/writing-for-agents"
+        }
+      ]
+    },
+    {
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "skills": [
+        {
+          "name": "brainstorming",
+          "path": "skills/brainstorming"
+        },
+        {
+          "name": "diagnosing-superpowers",
+          "path": "skills/diagnosing-superpowers"
+        },
+        {
+          "name": "dispatching-parallel-agents",
+          "path": "skills/dispatching-parallel-agents"
+        },
+        {
+          "name": "executing-plans",
+          "path": "skills/executing-plans"
+        },
+        {
+          "name": "finishing-a-development-branch",
+          "path": "skills/finishing-a-development-branch"
+        },
+        {
+          "name": "receiving-code-review",
+          "path": "skills/receiving-code-review"
+        },
+        {
+          "name": "requesting-code-review",
+          "path": "skills/requesting-code-review"
+        },
+        {
+          "name": "subagent-driven-development",
+          "path": "skills/subagent-driven-development"
+        },
+        {
+          "name": "systematic-debugging",
+          "path": "skills/systematic-debugging"
+        },
+        {
+          "name": "test-driven-development",
+          "path": "skills/test-driven-development"
+        },
+        {
+          "name": "using-git-worktrees",
+          "path": "skills/using-git-worktrees"
+        },
+        {
+          "name": "using-superpowers",
+          "path": "skills/using-superpowers"
+        },
+        {
+          "name": "verification-before-completion",
+          "path": "skills/verification-before-completion"
+        },
+        {
+          "name": "writing-plans",
+          "path": "skills/writing-plans"
+        },
+        {
+          "name": "writing-skills",
+          "path": "skills/writing-skills"
+        }
+      ]
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "skills": [
+        {
+          "name": "ponytail",
+          "path": "skills/ponytail"
+        },
+        {
+          "name": "ponytail-audit",
+          "path": "skills/ponytail-audit"
+        },
+        {
+          "name": "ponytail-debt",
+          "path": "skills/ponytail-debt"
+        },
+        {
+          "name": "ponytail-gain",
+          "path": "skills/ponytail-gain"
+        },
+        {
+          "name": "ponytail-help",
+          "path": "skills/ponytail-help"
+        },
+        {
+          "name": "ponytail-review",
+          "path": "skills/ponytail-review"
+        },
+        {
+          "name": "ponytail-task-to-pr",
+          "path": "skills/ponytail-task-to-pr"
+        }
+      ]
+    },
+    {
+      "repo": "backnotprop/pstack",
+      "commit": "b5c32a3cc6cf2cefbaf1e5c35b933d614635ad5f",
+      "skills": [
+        {
+          "name": "architect",
+          "path": "skills/architect"
+        },
+        {
+          "name": "arena",
+          "path": "skills/arena"
+        },
+        {
+          "name": "automate-me",
+          "path": "skills/automate-me"
+        },
+        {
+          "name": "benchmark-checklist",
+          "path": "skills/benchmark-checklist"
+        },
+        {
+          "name": "blast-radius",
+          "path": "skills/blast-radius"
+        },
+        {
+          "name": "bro",
+          "path": "skills/bro"
+        },
+        {
+          "name": "correct",
+          "path": "skills/correct"
+        },
+        {
+          "name": "create-formal-verification-skill",
+          "path": "skills/create-formal-verification-skill"
+        },
+        {
+          "name": "create-verification-skill",
+          "path": "skills/create-verification-skill"
+        },
+        {
+          "name": "figure-it-out",
+          "path": "skills/figure-it-out"
+        },
+        {
+          "name": "how",
+          "path": "skills/how"
+        },
+        {
+          "name": "in-your-own-words",
+          "path": "skills/in-your-own-words"
+        },
+        {
+          "name": "interrogate",
+          "path": "skills/interrogate"
+        },
+        {
+          "name": "ketchup",
+          "path": "skills/ketchup"
+        },
+        {
+          "name": "ketchup-video",
+          "path": "skills/ketchup-video"
+        },
+        {
+          "name": "maintain-formal-verification-skill",
+          "path": "skills/maintain-formal-verification-skill"
+        },
+        {
+          "name": "maintain-verification-skill",
+          "path": "skills/maintain-verification-skill"
+        },
+        {
+          "name": "make-bot-ui",
+          "path": "skills/make-bot-ui"
+        },
+        {
+          "name": "no-comments",
+          "path": "skills/no-comments"
+        },
+        {
+          "name": "no-prose",
+          "path": "skills/no-prose"
+        },
+        {
+          "name": "poteto-help",
+          "path": "skills/poteto-help"
+        },
+        {
+          "name": "poteto-mode",
+          "path": "skills/poteto-mode"
+        },
+        {
+          "name": "principle-attack-the-premise",
+          "path": "skills/principle-attack-the-premise"
+        },
+        {
+          "name": "principle-boundary-discipline",
+          "path": "skills/principle-boundary-discipline"
+        },
+        {
+          "name": "principle-build-the-lever",
+          "path": "skills/principle-build-the-lever"
+        },
+        {
+          "name": "principle-encode-lessons-in-structure",
+          "path": "skills/principle-encode-lessons-in-structure"
+        },
+        {
+          "name": "principle-exhaust-the-design-space",
+          "path": "skills/principle-exhaust-the-design-space"
+        },
+        {
+          "name": "principle-experience-first",
+          "path": "skills/principle-experience-first"
+        },
+        {
+          "name": "principle-explain-the-number",
+          "path": "skills/principle-explain-the-number"
+        },
+        {
+          "name": "principle-fix-root-causes",
+          "path": "skills/principle-fix-root-causes"
+        },
+        {
+          "name": "principle-foundational-thinking",
+          "path": "skills/principle-foundational-thinking"
+        },
+        {
+          "name": "principle-guard-the-context-window",
+          "path": "skills/principle-guard-the-context-window"
+        },
+        {
+          "name": "principle-laziness-protocol",
+          "path": "skills/principle-laziness-protocol"
+        },
+        {
+          "name": "principle-make-operations-idempotent",
+          "path": "skills/principle-make-operations-idempotent"
+        },
+        {
+          "name": "principle-migrate-callers-then-delete-legacy-apis",
+          "path": "skills/principle-migrate-callers-then-delete-legacy-apis"
+        },
+        {
+          "name": "principle-minimize-reader-load",
+          "path": "skills/principle-minimize-reader-load"
+        },
+        {
+          "name": "principle-model-the-domain",
+          "path": "skills/principle-model-the-domain"
+        },
+        {
+          "name": "principle-never-block-on-the-human",
+          "path": "skills/principle-never-block-on-the-human"
+        },
+        {
+          "name": "principle-outcome-oriented-execution",
+          "path": "skills/principle-outcome-oriented-execution"
+        },
+        {
+          "name": "principle-prove-it-works",
+          "path": "skills/principle-prove-it-works"
+        },
+        {
+          "name": "principle-redesign-from-first-principles",
+          "path": "skills/principle-redesign-from-first-principles"
+        },
+        {
+          "name": "principle-separate-before-serializing-shared-state",
+          "path": "skills/principle-separate-before-serializing-shared-state"
+        },
+        {
+          "name": "principle-sequence-verifiable-units",
+          "path": "skills/principle-sequence-verifiable-units"
+        },
+        {
+          "name": "principle-subtract-before-you-add",
+          "path": "skills/principle-subtract-before-you-add"
+        },
+        {
+          "name": "principle-test-behavior-not-implementation",
+          "path": "skills/principle-test-behavior-not-implementation"
+        },
+        {
+          "name": "principle-type-system-discipline",
+          "path": "skills/principle-type-system-discipline"
+        },
+        {
+          "name": "recall",
+          "path": "skills/recall"
+        },
+        {
+          "name": "reflect",
+          "path": "skills/reflect"
+        },
+        {
+          "name": "reframe",
+          "path": "skills/reframe"
+        },
+        {
+          "name": "setup-pstack",
+          "path": "skills/setup-pstack"
+        },
+        {
+          "name": "sharpen",
+          "path": "skills/sharpen"
+        },
+        {
+          "name": "show-me-your-work",
+          "path": "skills/show-me-your-work"
+        },
+        {
+          "name": "statechart",
+          "path": "skills/statechart"
+        },
+        {
+          "name": "swarm",
+          "path": "skills/swarm"
+        },
+        {
+          "name": "tdd",
+          "path": "skills/tdd"
+        },
+        {
+          "name": "teach",
+          "path": "skills/teach"
+        },
+        {
+          "name": "technical-writing",
+          "path": "skills/technical-writing"
+        },
+        {
+          "name": "typescript-best-practices",
+          "path": "skills/typescript-best-practices"
+        },
+        {
+          "name": "unslop",
+          "path": "skills/unslop"
+        },
+        {
+          "name": "why",
+          "path": "skills/why"
+        }
+      ]
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "skills": [
+        {
+          "name": "security-audit",
+          "path": "skills/security-audit"
+        }
+      ]
+    }
+  ],
+  "preferences": {
+    "tdd": "mattpocock/skills",
+    "teach": "mattpocock/skills"
+  }
+}
